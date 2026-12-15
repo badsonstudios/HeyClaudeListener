@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/HeyClaudeListener/HeyClaudeListener.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HeyClaudeListener.Tests/HeyClaudeListener.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/UiaProbe/UiaProbe.csproj" />
+  </Folder>
+</Solution>

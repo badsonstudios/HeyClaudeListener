@@ -1,0 +1,19 @@
+# .NET / Visual Studio build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Pp]ublish/
+*.user
+*.suo
+*.rsuser
+.vs/
+*.zip
+
+# Downloaded models (fetched by tools/get-models.ps1, too large for git)
+src/HeyClaudeListener/models/kws/*
+src/HeyClaudeListener/models/oww/*
+!src/HeyClaudeListener/models/**/.gitkeep
+
+# UiaProbe raw dumps (may contain window text; summarised in docs/SPIKE-RESULTS.md)
+tools/UiaProbe/out/
